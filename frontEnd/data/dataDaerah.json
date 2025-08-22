@@ -1,0 +1,625 @@
+{
+  "provinsi": [
+    {
+      "nama": "Aceh",
+      "kota": [
+        "Banda Aceh",
+        "Langsa",
+        "Lhokseumawe",
+        "Meulaboh",
+        "Sabang",
+        "Subulussalam",
+        "Aceh Besar",
+        "Aceh Barat",
+        "Aceh Selatan",
+        "Aceh Timur",
+        "Aceh Utara"
+      ]
+    },
+    {
+      "nama": "Sumatera Utara",
+      "kota": [
+        "Medan",
+        "Binjai",
+        "Gunungsitoli",
+        "Padangsidimpuan",
+        "Pematangsiantar",
+        "Sibolga",
+        "Tanjungbalai",
+        "Tebing Tinggi",
+        "Deli Serdang",
+        "Karo",
+        "Labuhanbatu",
+        "Tapanuli Selatan"
+      ]
+    },
+    {
+      "nama": "Sumatera Barat",
+      "kota": [
+        "Padang",
+        "Bukittinggi",
+        "Padangpanjang",
+        "Pariaman",
+        "Payakumbuh",
+        "Sawahlunto",
+        "Solok",
+        "Agam",
+        "Dharmasraya",
+        "Lima Puluh Kota",
+        "Padang Pariaman",
+        "Pasaman"
+      ]
+    },
+    {
+      "nama": "Riau",
+      "kota": [
+        "Pekanbaru",
+        "Dumai",
+        "Bengkalis",
+        "Indragiri Hulu",
+        "Indragiri Hilir",
+        "Kampar",
+        "Kuantan Singingi",
+        "Pelalawan",
+        "Rokan Hulu",
+        "Rokan Hilir",
+        "Siak"
+      ]
+    },
+    {
+      "nama": "Kepulauan Riau",
+      "kota": [
+        "Batam",
+        "Tanjungpinang",
+        "Bintan",
+        "Karimun",
+        "Lingga",
+        "Natuna",
+        "Anambas"
+      ]
+    },
+    {
+      "nama": "Jambi",
+      "kota": [
+        "Jambi",
+        "Sungai Penuh",
+        "Batanghari",
+        "Bungo",
+        "Kerinci",
+        "Merangin",
+        "Muaro Jambi",
+        "Sarolangun",
+        "Tanjung Jabung Barat",
+        "Tanjung Jabung Timur",
+        "Tebo"
+      ]
+    },
+    {
+      "nama": "Sumatera Selatan",
+      "kota": [
+        "Palembang",
+        "Lubuklinggau",
+        "Pagar Alam",
+        "Prabumulih",
+        "Banyuasin",
+        "Empat Lawang",
+        "Lahat",
+        "Muara Enim",
+        "Musi Banyuasin",
+        "Musi Rawas",
+        "Ogan Ilir",
+        "Ogan Komering Ilir"
+      ]
+    },
+    {
+      "nama": "Bangka Belitung",
+      "kota": [
+        "Pangkalpinang",
+        "Bangka",
+        "Bangka Barat",
+        "Bangka Selatan",
+        "Bangka Tengah",
+        "Belitung",
+        "Belitung Timur"
+      ]
+    },
+    {
+      "nama": "Bengkulu",
+      "kota": [
+        "Bengkulu",
+        "Bengkulu Selatan",
+        "Bengkulu Tengah",
+        "Bengkulu Utara",
+        "Kaur",
+        "Kepahiang",
+        "Lebong",
+        "Mukomuko",
+        "Rejang Lebong",
+        "Seluma"
+      ]
+    },
+    {
+      "nama": "Lampung",
+      "kota": [
+        "Bandar Lampung",
+        "Metro",
+        "Lampung Barat",
+        "Lampung Selatan",
+        "Lampung Tengah",
+        "Lampung Timur",
+        "Lampung Utara",
+        "Mesuji",
+        "Pesawaran",
+        "Pesisir Barat",
+        "Pringsewu",
+        "Tanggamus",
+        "Tulang Bawang",
+        "Way Kanan"
+      ]
+    },
+    {
+      "nama": "DKI Jakarta",
+      "kota": [
+        "Jakarta Pusat",
+        "Jakarta Utara",
+        "Jakarta Barat",
+        "Jakarta Selatan",
+        "Jakarta Timur",
+        "Kepulauan Seribu"
+      ]
+    },
+    {
+      "nama": "Jawa Barat",
+      "kota": [
+        "Bandung",
+        "Bekasi",
+        "Bogor",
+        "Cimahi",
+        "Cirebon",
+        "Depok",
+        "Sukabumi",
+        "Tasikmalaya",
+        "Banjar",
+        "Bandung Barat",
+        "Ciamis",
+        "Cianjur",
+        "Garut",
+        "Indramayu",
+        "Karawang",
+        "Kuningan",
+        "Majalengka",
+        "Pangandaran",
+        "Purwakarta",
+        "Subang",
+        "Sumedang"
+      ]
+    },
+    {
+      "nama": "Banten",
+      "kota": [
+        "Serang",
+        "Cilegon",
+        "Tangerang",
+        "Tangerang Selatan",
+        "Lebak",
+        "Pandeglang"
+      ]
+    },
+    {
+      "nama": "Jawa Tengah",
+      "kota": [
+        "Semarang",
+        "Magelang",
+        "Pekalongan",
+        "Salatiga",
+        "Surakarta",
+        "Tegal",
+        "Banjarnegara",
+        "Banyumas",
+        "Batang",
+        "Blora",
+        "Boyolali",
+        "Brebes",
+        "Cilacap",
+        "Demak",
+        "Grobogan",
+        "Jepara",
+        "Karanganyar",
+        "Kebumen",
+        "Kendal",
+        "Klaten",
+        "Kudus",
+        "Magelang",
+        "Pati",
+        "Pemalang",
+        "Purbalingga",
+        "Purworejo",
+        "Rembang",
+        "Semarang",
+        "Sragen",
+        "Sukoharjo",
+        "Tegal",
+        "Temanggung",
+        "Wonogiri",
+        "Wonosobo"
+      ]
+    },
+    {
+      "nama": "DI Yogyakarta",
+      "kota": [
+        "Yogyakarta",
+        "Sleman",
+        "Bantul",
+        "Gunungkidul",
+        "Kulon Progo"
+      ]
+    },
+    {
+      "nama": "Jawa Timur",
+      "kota": [
+        "Surabaya",
+        "Malang",
+        "Madiun",
+        "Mojokerto",
+        "Pasuruan",
+        "Probolinggo",
+        "Blitar",
+        "Kediri",
+        "Batu",
+        "Bangkalan",
+        "Banyuwangi",
+        "Bondowoso",
+        "Bojonegoro",
+        "Gresik",
+        "Jember",
+        "Jombang",
+        "Lamongan",
+        "Lumajang",
+        "Magetan",
+        "Nganjuk",
+        "Ngawi",
+        "Pacitan",
+        "Pamekasan",
+        "Ponorogo",
+        "Sampang",
+        "Sidoarjo",
+        "Situbondo",
+        "Sumenep",
+        "Trenggalek",
+        "Tuban",
+        "Tulungagung"
+      ]
+    },
+    {
+      "nama": "Bali",
+      "kota": [
+        "Denpasar",
+        "Badung",
+        "Bangli",
+        "Buleleng",
+        "Gianyar",
+        "Jembrana",
+        "Karangasem",
+        "Klungkung",
+        "Tabanan"
+      ]
+    },
+    {
+      "nama": "Nusa Tenggara Barat",
+      "kota": [
+        "Mataram",
+        "Bima",
+        "Bima",
+        "Dompu",
+        "Lombok Barat",
+        "Lombok Tengah",
+        "Lombok Timur",
+        "Lombok Utara",
+        "Sumbawa",
+        "Sumbawa Barat"
+      ]
+    },
+    {
+      "nama": "Nusa Tenggara Timur",
+      "kota": [
+        "Kupang",
+        "Alor",
+        "Belu",
+        "Ende",
+        "Flores Timur",
+        "Kupang",
+        "Lembata",
+        "Manggarai",
+        "Manggarai Barat",
+        "Manggarai Timur",
+        "Nagekeo",
+        "Ngada",
+        "Rote Ndao",
+        "Sabu Raijua",
+        "Sikka",
+        "Sumba Barat",
+        "Sumba Barat Daya",
+        "Sumba Tengah",
+        "Sumba Timur",
+        "Timor Tengah Selatan",
+        "Timor Tengah Utara"
+      ]
+    },
+    {
+      "nama": "Kalimantan Barat",
+      "kota": [
+        "Pontianak",
+        "Singkawang",
+        "Bengkayang",
+        "Kapuas Hulu",
+        "Kayong Utara",
+        "Ketapang",
+        "Kubu Raya",
+        "Landak",
+        "Melawi",
+        "Sambas",
+        "Sanggau",
+        "Sekadau",
+        "Sintang"
+      ]
+    },
+    {
+      "nama": "Kalimantan Tengah",
+      "kota": [
+        "Palangka Raya",
+        "Barito Selatan",
+        "Barito Timur",
+        "Barito Utara",
+        "Gunung Mas",
+        "Kapuas",
+        "Katingan",
+        "Kotawaringin Barat",
+        "Kotawaringin Timur",
+        "Lamandau",
+        "Murung Raya",
+        "Pulang Pisau",
+        "Sukamara",
+        "Seruyan"
+      ]
+    },
+    {
+      "nama": "Kalimantan Selatan",
+      "kota": [
+        "Banjarmasin",
+        "Banjarbaru",
+        "Balangan",
+        "Banjar",
+        "Barito Kuala",
+        "Hulu Sungai Selatan",
+        "Hulu Sungai Tengah",
+        "Hulu Sungai Utara",
+        "Kotabaru",
+        "Tabalong",
+        "Tanah Bumbu",
+        "Tanah Laut",
+        "Tapin"
+      ]
+    },
+    {
+      "nama": "Kalimantan Timur",
+      "kota": [
+        "Samarinda",
+        "Balikpapan",
+        "Bontang",
+        "Berau",
+        "Kutai Barat",
+        "Kutai Kartanegara",
+        "Kutai Timur",
+        "Mahakam Ulu",
+        "Paser",
+        "Penajam Paser Utara"
+      ]
+    },
+    {
+      "nama": "Kalimantan Utara",
+      "kota": [
+        "Tarakan",
+        "Bulungan",
+        "Malinau",
+        "Nunukan",
+        "Tana Tidung"
+      ]
+    },
+    {
+      "nama": "Sulawesi Utara",
+      "kota": [
+        "Manado",
+        "Bitung",
+        "Kotamobagu",
+        "Tomohon",
+        "Bolaang Mongondow",
+        "Bolaang Mongondow Selatan",
+        "Bolaang Mongondow Timur",
+        "Bolaang Mongondow Utara",
+        "Kepulauan Sangihe",
+        "Kepulauan Siau Tagulandang Biaro",
+        "Kepulauan Talaud",
+        "Minahasa",
+        "Minahasa Selatan",
+        "Minahasa Tenggara",
+        "Minahasa Utara"
+      ]
+    },
+    {
+      "nama": "Gorontalo",
+      "kota": [
+        "Gorontalo",
+        "Boalemo",
+        "Bone Bolango",
+        "Gorontalo",
+        "Gorontalo Utara",
+        "Pohuwato"
+      ]
+    },
+    {
+      "nama": "Sulawesi Tengah",
+      "kota": [
+        "Palu",
+        "Banggai",
+        "Banggai Kepulauan",
+        "Banggai Laut",
+        "Buol",
+        "Donggala",
+        "Morowali",
+        "Morowali Utara",
+        "Parigi Moutong",
+        "Poso",
+        "Sigi",
+        "Tojo Una-Una",
+        "Tolitoli"
+      ]
+    },
+    {
+      "nama": "Sulawesi Barat",
+      "kota": [
+        "Mamuju",
+        "Majene",
+        "Mamasa",
+        "Mamuju",
+        "Mamuju Tengah",
+        "Mamuju Utara",
+        "Polewali Mandar"
+      ]
+    },
+    {
+      "nama": "Sulawesi Selatan",
+      "kota": [
+        "Makassar",
+        "Palopo",
+        "Parepare",
+        "Bantaeng",
+        "Barru",
+        "Bone",
+        "Bulukumba",
+        "Enrekang",
+        "Gowa",
+        "Jeneponto",
+        "Kepulauan Selayar",
+        "Luwu",
+        "Luwu Timur",
+        "Luwu Utara",
+        "Maros",
+        "Pangkajene dan Kepulauan",
+        "Pinrang",
+        "Sidenreng Rappang",
+        "Sinjai",
+        "Soppeng",
+        "Takalar",
+        "Tana Toraja",
+        "Toraja Utara",
+        "Wajo"
+      ]
+    },
+    {
+      "nama": "Sulawesi Tenggara",
+      "kota": [
+        "Kendari",
+        "Bau-Bau",
+        "Bombana",
+        "Buton",
+        "Buton Selatan",
+        "Buton Tengah",
+        "Buton Utara",
+        "Kolaka",
+        "Kolaka Timur",
+        "Kolaka Utara",
+        "Konawe",
+        "Konawe Kepulauan",
+        "Konawe Selatan",
+        "Konawe Utara",
+        "Muna",
+        "Muna Barat",
+        "Wakatobi"
+      ]
+    },
+    {
+      "nama": "Maluku",
+      "kota": [
+        "Ambon",
+        "Tual",
+        "Buru",
+        "Buru Selatan",
+        "Kepulauan Aru",
+        "Maluku Barat Daya",
+        "Maluku Tengah",
+        "Maluku Tenggara",
+        "Maluku Tenggara Barat",
+        "Seram Bagian Barat",
+        "Seram Bagian Timur"
+      ]
+    },
+    {
+      "nama": "Maluku Utara",
+      "kota": [
+        "Ternate",
+        "Tidore Kepulauan",
+        "Halmahera Barat",
+        "Halmahera Selatan",
+        "Halmahera Tengah",
+        "Halmahera Timur",
+        "Halmahera Utara",
+        "Kepulauan Sula",
+        "Pulau Morotai",
+        "Pulau Taliabu"
+      ]
+    },
+    {
+      "nama": "Papua",
+      "kota": [
+        "Jayapura",
+        "Asmat",
+        "Biak Numfor",
+        "Boven Digoel",
+        "Deiyai",
+        "Dogiyai",
+        "Intan Jaya",
+        "Jayapura",
+        "Jayawijaya",
+        "Keerom",
+        "Kepulauan Yapen",
+        "Lanny Jaya",
+        "Mamberamo Raya",
+        "Mamberamo Tengah",
+        "Mappi",
+        "Merauke",
+        "Mimika",
+        "Nabire",
+        "Nduga",
+        "Paniai",
+        "Pegunungan Bintang",
+        "Puncak",
+        "Puncak Jaya",
+        "Sarmi",
+        "Supiori",
+        "Tolikara",
+        "Waropen",
+        "Yahukimo",
+        "Yalimo"
+      ]
+    },
+    {
+      "nama": "Papua Barat",
+      "kota": [
+        "Manokwari",
+        "Sorong",
+        "Fakfak",
+        "Kaimana",
+        "Manokwari",
+        "Manokwari Selatan",
+        "Maybrat",
+        "Pegunungan Arfak",
+        "Raja Ampat",
+        "Sorong",
+        "Sorong Selatan",
+        "Tambrauw",
+        "Teluk Bintuni",
+        "Teluk Wondama"
+      ]
+    }
+  ]
+}

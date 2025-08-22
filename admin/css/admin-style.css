@@ -1,0 +1,6 @@
+/* admin-style.css - tambahan kecil untuk tampilan */
+body { font-family: Inter, ui-sans-serif, system-ui; }
+.sidebar-link.active { background-color: rgba(99,102,241,0.06); }
+.hidden { display: none; }
+.table { border-collapse: collapse; width: 100%; }
+.table th, .table td { padding: 0.75rem; border-bottom: 1px solid #e5e7eb; }

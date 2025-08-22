@@ -1,0 +1,40 @@
+<?php
+/**
+ * Database Configuration
+ * Teman Relawan Indonesia
+ */
+
+// Database Configuration
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'teman_relawan');
+define('DB_USER', 'root');
+define('DB_PASS', ''); // Default XAMPP password is empty
+
+// Application Configuration
+define('BASE_URL', 'http://localhost/teman-relawan/');
+define('BASE_PATH', __DIR__ . '/');
+
+// Security Configuration
+define('SECRET_KEY', 'your-secret-key-here-change-this-in-production');
+define('SESSION_LIFETIME', 3600); // 1 hour
+
+// Error Reporting
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+// Timezone
+date_default_timezone_set('Asia/Jakarta');
+
+// Autoloader
+spl_autoload_register(function ($class) {
+    $file = BASE_PATH . 'classes/' . str_replace('\\', '/', $class) . '.php';
+    if (file_exists($file)) {
+        require_once $file;
+    }
+});
+
+// Start session
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
