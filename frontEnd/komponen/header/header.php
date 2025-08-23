@@ -15,7 +15,7 @@ if (!defined('SITE_NAME')) {
       <!-- Logo -->
       <div class="flex items-center gap-4 md:gap-6">
         <a href="./index.php">
-          <img src="./assets/image/logo/logotri.png" alt="Logo TRI" class="h-10 w-auto" />
+          <img src="./assets/image/logo/logotri.PNG" alt="Logo TRI" class="h-10 w-auto" />
         </a>
         <a href="#">
           <img src="./assets/image/logo/logobantuteman.jpg" alt="Logo Bantu Teman" class="h-10 w-auto" />
