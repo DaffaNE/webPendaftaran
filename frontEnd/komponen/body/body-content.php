@@ -226,7 +226,7 @@ function scrollToAbout() {
                     <!-- Enhanced image with overlay -->
                     <div class="relative overflow-hidden">
                       <?php if (!empty($event['image_path'])): ?>
-                        <img src="/webPendaftaran/admin/uploads/imgEvent/<?php echo htmlspecialchars($event['image_path']); ?>" 
+                        <img src="/admin/uploads/imgEvent/<?php echo htmlspecialchars($event['image_path']); ?>" 
                              alt="<?php echo htmlspecialchars($event['title']); ?>" 
                              class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" />
                       <?php else: ?>
