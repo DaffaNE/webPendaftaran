@@ -94,7 +94,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     ];
     
     // Call API to create pendaftar
-    $apiUrl = 'http://localhost/webPendaftaran/api/pendaftar.php?action=create';
+    $apiUrl = '/api/pendaftar.php?action=create';
     
     $ch = curl_init();
     curl_setopt($ch, CURLOPT_URL, $apiUrl);
@@ -953,7 +953,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           
           if (pendaftarUuid) {
             // Delete the pending registration and related answers
-            fetch('http://localhost/webPendaftaran/api/pendaftar.php?action=delete', {
+            fetch('/api/pendaftar.php?action=delete', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
