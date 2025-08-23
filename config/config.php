@@ -6,7 +6,7 @@
 
 // Database Configuration
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'teman_relawan');
+define('DB_NAME', 'temt8941_teman_relawan');
 define('DB_USER', 'temt8941_angga');
 define('DB_PASS', 'Cilkucil2013@');
 
