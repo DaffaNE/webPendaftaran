@@ -1,6 +1,17 @@
 ---
-# Replace /home/user/public_html/ with the correct deployment path on your cPanel server.
 deployment:
   tasks:
+    # Set deployment path
     - export DEPLOYPATH=/home/temt8941/public_html/
-    - /bin/rsync -aP --exclude '.git' --exclude '.idea' --exclude 'cpanel.yml' . ${DEPLOYPATH} --delete-after
+    
+    # Keep uploads and .htaccess, delete everything else
+    - /bin/find $DEPLOYPATH ! -name 'uploads' ! -name '.htaccess' -mindepth 1 -maxdepth 1 -exec rm -rf {} \;
+    
+    # Copy all files INCLUDING dotfiles
+    - /bin/cp -R . $DEPLOYPATH
+    
+    # Set permissions for directories
+    - /bin/find $DEPLOYPATH -type d -exec chmod 755 {} \;
+    
+    # Set permissions for files
+    - /bin/find $DEPLOYPATH -type f -exec chmod 644 {} \;
