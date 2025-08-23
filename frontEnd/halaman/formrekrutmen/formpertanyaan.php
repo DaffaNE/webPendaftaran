@@ -13,7 +13,7 @@ if (!defined('DB_HOST')) {
 if (!defined('SITE_NAME')) {
     // Only define frontend-specific constants, skip BASE_PATH redefinition
     define('SITE_NAME', 'Teman Relawan Indonesia');
-    define('SITE_URL', '/frontEnd');
+    define('SITE_URL', 'frontEnd');
     define('ADMIN_EMAIL', 'info@temanrelawan.org');
     define('WHATSAPP_NUMBER', '62895337811318');
     
@@ -485,7 +485,7 @@ $departemenTitle = ucfirst($departemen);
           const pendaftarUuid = '<?php echo $pendaftarUuid; ?>';
           
           // First fetch the current pendaftar data for prefilling
-          fetch('/api/pendaftar.php?action=read&uuid=' + pendaftarUuid, {
+          fetch('api/pendaftar.php?action=read&uuid=' + pendaftarUuid, {
             method: 'GET',
             headers: {
               'Accept': 'application/json'
@@ -520,7 +520,7 @@ $departemenTitle = ucfirst($departemen);
             }
             
             // Now delete the registration data
-            return fetch('/api/pendaftar.php?action=delete', {
+            return fetch('api/pendaftar.php?action=delete', {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',

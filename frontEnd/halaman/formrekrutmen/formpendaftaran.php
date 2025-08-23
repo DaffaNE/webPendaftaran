@@ -94,7 +94,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     ];
     
     // Call API to create pendaftar
-    $apiUrl = '/api/pendaftar.php?action=create';
+    $apiUrl = 'api/pendaftar.php?action=create';
     
     $ch = curl_init();
     curl_setopt($ch, CURLOPT_URL, $apiUrl);
