@@ -11,7 +11,7 @@ define('DB_USER', 'temt8941_angga');
 define('DB_PASS', 'Cilkucil2013@');
 
 // Application Configuration
-define('BASE_URL', 'http://localhost/teman-relawan/');
+define('BASE_URL', (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http") . "://$_SERVER[HTTP_HOST]/");
 define('BASE_PATH', __DIR__ . '/');
 
 // Security Configuration
