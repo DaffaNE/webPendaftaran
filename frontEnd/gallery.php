@@ -75,51 +75,6 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
         transform: scale(1.1);
     }
     
-    .gallery-overlay {
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: rgba(0, 0, 0, 0.6);
-        opacity: 0;
-        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-direction: column;
-    }
-    
-    .gallery-item:hover .gallery-overlay {
-        opacity: 1;
-    }
-    
-    .gallery-overlay-content {
-        text-align: center;
-        color: white;
-        transform: translateY(20px);
-        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-    
-    .gallery-item:hover .gallery-overlay-content {
-        transform: translateY(0);
-    }
-    
-    .filter-btn {
-        transition: all 0.3s ease;
-        background: white;
-        border: 2px solid #e2e8f0;
-    }
-    
-    .filter-btn:hover,
-    .filter-btn.active {
-        background: linear-gradient(135deg, #3B82F6, #1E40AF);
-        color: white;
-        border-color: #3B82F6;
-        transform: translateY(-2px);
-        box-shadow: 0 8px 25px -8px rgba(59, 130, 246, 0.4);
-    }
-    
     .lightbox {
         position: fixed;
         top: 0;
@@ -135,25 +90,27 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
     }
     
     .lightbox-content {
-        max-width: 90%;
-        max-height: 90%;
+        max-width: 80vw;
+        max-height: 80vh;
         position: relative;
     }
     
     .lightbox img {
         width: 100%;
         height: auto;
+        max-height: 80vh;
+        object-fit: contain;
         border-radius: 8px;
     }
     
     .lightbox-close {
         position: absolute;
-        top: -40px;
-        right: 0;
-        background: none;
+        top: 10px;
+        right: 10px;
+        background: rgba(0,0,0,0.5);
         border: none;
         color: white;
-        font-size: 30px;
+        font-size: 24px;
         cursor: pointer;
         width: 40px;
         height: 40px;
@@ -161,13 +118,56 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
         align-items: center;
         justify-content: center;
         border-radius: 50%;
-        background: rgba(255, 255, 255, 0.1);
         transition: all 0.3s ease;
+        z-index: 10001;
     }
     
     .lightbox-close:hover {
         background: rgba(255, 255, 255, 0.2);
         transform: scale(1.1);
+    }
+
+    .lightbox-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        z-index: 10000;
+    }
+
+    .lightbox-nav:hover {
+        background: rgba(255, 255, 255, 0.2);
+    }
+
+    .lightbox-prev {
+        left: -60px;
+    }
+
+    .lightbox-next {
+        right: -60px;
+    }
+
+    .lightbox-counter {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        background: rgba(0,0,0,0.5);
+        padding: 5px 15px;
+        border-radius: 15px;
+        font-size: 14px;
     }
   </style>
 </head>
@@ -194,7 +194,7 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
         </p>
         <div class="flex flex-wrap justify-center gap-4 text-sm">
           <div class="bg-white/20 backdrop-blur-sm rounded-full px-4 py-2">
-            <i class="fas fa-camera mr-2"></i>100+ Foto
+            <i class="fas fa-camera mr-2"></i>100 Foto
           </div>
           <div class="bg-white/20 backdrop-blur-sm rounded-full px-4 py-2">
             <i class="fas fa-calendar mr-2"></i>Berbagai Kegiatan
@@ -207,30 +207,6 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
     </div>
   </section>
 
-  <!-- Filter Section -->
-  <section class="py-8 bg-white border-b">
-    <div class="container mx-auto px-4">
-      <div class="max-w-4xl mx-auto">
-        <div class="flex flex-wrap justify-center gap-3" data-aos="fade-up">
-          <button class="filter-btn active px-6 py-3 rounded-full font-medium transition-all duration-300" data-filter="all">
-            <i class="fas fa-th mr-2"></i>Semua
-          </button>
-          <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300" data-filter="program">
-            <i class="fas fa-project-diagram mr-2"></i>Program
-          </button>
-          <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300" data-filter="kegiatan">
-            <i class="fas fa-calendar-alt mr-2"></i>Kegiatan
-          </button>
-          <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300" data-filter="volunteer">
-            <i class="fas fa-hands-helping mr-2"></i>Volunteer
-          </button>
-          <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300" data-filter="tim">
-            <i class="fas fa-users mr-2"></i>Tim
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Gallery Section -->
   <section class="py-16 bg-gray-50">
@@ -240,132 +216,44 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
           
           <!-- Gallery Item 1 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="program" data-aos="fade-up" data-aos-delay="100">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Program Edukasi" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Program Edukasi</h3>
-                <p class="text-sm opacity-90">Memberikan edukasi kepada masyarakat</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri1.JPG" alt="Program Edukasi" class="gallery-image">
           </div>
 
           <!-- Gallery Item 2 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="kegiatan" data-aos="fade-up" data-aos-delay="200">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Kegiatan Sosial" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Kegiatan Sosial</h3>
-                <p class="text-sm opacity-90">Membantu masyarakat yang membutuhkan</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri2.JPG" alt="Kegiatan Sosial" class="gallery-image">
           </div>
 
           <!-- Gallery Item 3 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="volunteer" data-aos="fade-up" data-aos-delay="300">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Aksi Volunteer" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Aksi Volunteer</h3>
-                <p class="text-sm opacity-90">Bergotong royong untuk kebaikan</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri3.JPG" alt="Aksi Volunteer" class="gallery-image">
           </div>
 
           <!-- Gallery Item 4 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="tim" data-aos="fade-up" data-aos-delay="400">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Tim TRI" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Tim TRI</h3>
-                <p class="text-sm opacity-90">Kebersamaan dalam berkarya</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri4.JPG" alt="Tim TRI" class="gallery-image">
           </div>
 
           <!-- Gallery Item 5 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="program" data-aos="fade-up" data-aos-delay="500">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Workshop" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Workshop</h3>
-                <p class="text-sm opacity-90">Pelatihan dan pengembangan skill</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri5.JPG" alt="Workshop" class="gallery-image">
           </div>
 
           <!-- Gallery Item 6 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="kegiatan" data-aos="fade-up" data-aos-delay="600">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Bakti Sosial" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Bakti Sosial</h3>
-                <p class="text-sm opacity-90">Berbagi kebahagiaan bersama</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri6.JPG" alt="Bakti Sosial" class="gallery-image">
           </div>
 
           <!-- Gallery Item 7 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="volunteer" data-aos="fade-up" data-aos-delay="700">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Gotong Royong" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Gotong Royong</h3>
-                <p class="text-sm opacity-90">Membangun bersama-sama</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri7.JPG" alt="Gotong Royong" class="gallery-image">
           </div>
 
           <!-- Gallery Item 8 -->
           <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="tim" data-aos="fade-up" data-aos-delay="800">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Rapat Koordinasi" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Koordinasi</h3>
-                <p class="text-sm opacity-90">Sinergi dalam bekerja</p>
-              </div>
-            </div>
+            <img src="./assets/image/galeri8.JPG" alt="Rapat Koordinasi" class="gallery-image">
           </div>
 
-          <!-- Additional Gallery Items -->
-          <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="program" data-aos="fade-up" data-aos-delay="900">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Seminar" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Seminar</h3>
-                <p class="text-sm opacity-90">Berbagi pengetahuan</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="kegiatan" data-aos="fade-up" data-aos-delay="1000">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Kampanye" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Kampanye</h3>
-                <p class="text-sm opacity-90">Menyuarakan kebaikan</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="volunteer" data-aos="fade-up" data-aos-delay="1100">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Aksi Lingkungan" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Aksi Lingkungan</h3>
-                <p class="text-sm opacity-90">Menjaga bumi kita</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="gallery-item rounded-xl shadow-lg overflow-hidden aspect-square cursor-pointer" data-category="tim" data-aos="fade-up" data-aos-delay="1200">
-            <img src="./assets/image/Tentangkami.jpeg" alt="Gathering" class="gallery-image">
-            <div class="gallery-overlay">
-              <div class="gallery-overlay-content">
-                <h3 class="text-lg font-semibold mb-2">Gathering</h3>
-                <p class="text-sm opacity-90">Mempererat silaturahmi</p>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -377,7 +265,10 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
       <button class="lightbox-close" id="lightboxClose">
         <i class="fas fa-times"></i>
       </button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
       <img id="lightboxImage" src="" alt="">
+      <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+      <div class="lightbox-counter" id="lightboxCounter"></div>
     </div>
   </div>
 
@@ -429,22 +320,43 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
     const lightbox = document.getElementById('lightbox');
     const lightboxImage = document.getElementById('lightboxImage');
     const lightboxClose = document.getElementById('lightboxClose');
+    const lightboxPrev = document.getElementById('lightboxPrev');
+    const lightboxNext = document.getElementById('lightboxNext');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    let currentIndex = 0;
 
-    galleryItems.forEach(item => {
+    const galleryImageElements = document.querySelectorAll('.gallery-item');
+    const galleryImages = Array.from(galleryImageElements).map(item => {
+        return {
+            src: item.querySelector('.gallery-image').src,
+            alt: item.querySelector('.gallery-image').alt
+        };
+    });
+
+    function showImage(index) {
+        if (index >= 0 && index < galleryImages.length) {
+            const image = galleryImages[index];
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+            currentIndex = index;
+            lightboxCounter.textContent = `${index + 1} / ${galleryImages.length}`;
+        }
+    }
+
+    galleryImageElements.forEach((item, index) => {
       item.addEventListener('click', () => {
-        const imgSrc = item.querySelector('.gallery-image').src;
-        const imgAlt = item.querySelector('.gallery-image').alt;
-        
-        lightboxImage.src = imgSrc;
-        lightboxImage.alt = imgAlt;
         lightbox.style.display = 'flex';
-        
-        // Prevent body scroll
+        showImage(index);
         document.body.style.overflow = 'hidden';
       });
     });
 
     // Close lightbox
+    function closeLightbox() {
+      lightbox.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+
     lightboxClose.addEventListener('click', closeLightbox);
     lightbox.addEventListener('click', (e) => {
       if (e.target === lightbox) {
@@ -452,17 +364,28 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
       }
     });
 
-    // ESC key to close lightbox
+    // Navigate with keys and buttons
+    function navigate(direction) {
+        const newIndex = currentIndex + direction;
+        if (newIndex >= 0 && newIndex < galleryImages.length) {
+            showImage(newIndex);
+        }
+    }
+
+    lightboxPrev.addEventListener('click', () => navigate(-1));
+    lightboxNext.addEventListener('click', () => navigate(1));
+
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeLightbox();
+      if (lightbox.style.display === 'flex') {
+          if (e.key === 'Escape') {
+            closeLightbox();
+          } else if (e.key === 'ArrowLeft') {
+            navigate(-1);
+          } else if (e.key === 'ArrowRight') {
+            navigate(1);
+          }
       }
     });
-
-    function closeLightbox() {
-      lightbox.style.display = 'none';
-      document.body.style.overflow = 'auto';
-    }
 
     // Load more functionality (placeholder)
     document.querySelector('button').addEventListener('click', function() {
@@ -470,6 +393,19 @@ $page_description = "Galeri dokumentasi kegiatan dan momen terbaik Teman Relawan
       alert('Fitur "Muat Lebih Banyak" akan segera tersedia!');
     });
   </script>
+
+// Add this script at the bottom of the file before closing body tag
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const galleryImages = document.querySelectorAll('#galleryGrid .gallery-image');
+        const imageCount = galleryImages.length;
+        
+        const counterBadge = document.querySelector('.flex.flex-wrap.justify-center.gap-4.text-sm div:first-child');
+        if (counterBadge) {
+            counterBadge.innerHTML = `<i class="fas fa-camera mr-2"></i>${imageCount} Foto`;
+        }
+    });
+</script>
 
 </body>
 </html>
