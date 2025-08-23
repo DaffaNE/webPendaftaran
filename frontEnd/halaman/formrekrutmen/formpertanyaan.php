@@ -483,9 +483,8 @@ $departemenTitle = ucfirst($departemen);
           confirmBack.disabled = true;
           
           const pendaftarUuid = '<?php echo $pendaftarUuid; ?>';
-          const BASE_URL = '<?php echo BASE_URL; ?>';
           // First fetch the current pendaftar data for prefilling
-          fetch(`${BASE_URL}api/pendaftar.php?action=read&uuid=` + pendaftarUuid, {
+          fetch('https://temanrelawanindonesia.org/api/pendaftar.php?action=read&uuid=' + pendaftarUuid, {
             method: 'GET',
             headers: {
               'Accept': 'application/json'
@@ -520,8 +519,7 @@ $departemenTitle = ucfirst($departemen);
             }
             
             // Now delete the registration data
-            const BASE_URL = '<?php echo BASE_URL; ?>';
-            return fetch(`${BASE_URL}api/pendaftar.php?action=delete`, {
+            return fetch('https://temanrelawanindonesia.org/api/pendaftar.php?action=delete', {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',

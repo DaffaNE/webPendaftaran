@@ -953,8 +953,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           
           if (pendaftarUuid) {
             // Delete the pending registration and related answers
-            const BASE_URL = '<?php echo BASE_URL; ?>';
-            fetch(`https://temanrelawanindonesia.org/api/pendaftar.php?action=delete`, {
+            fetch('https://temanrelawanindonesia.org/api/pendaftar.php?action=delete', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
