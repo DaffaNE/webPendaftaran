@@ -94,7 +94,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     ];
     
     // Call API to create pendaftar
-    $apiUrl = BASE_URL . '/api/pendaftar.php?action=create';
+    $apiUrl = 'https://temanrelawanindonesia.org/api/pendaftar.php?action=create';
 
     $ch = curl_init();
     curl_setopt($ch, CURLOPT_URL, $apiUrl);

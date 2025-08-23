@@ -11,11 +11,16 @@ define('DB_USER', 'temt8941_angga');
 define('DB_PASS', 'Cilkucil2013@');
 
 // Application Configuration
-define('BASE_URL', (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http")
-    . "://$_SERVER[HTTP_HOST]"
-    . rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/')
-    . '/');
-define('BASE_PATH', __DIR__ . '/');
+// Determine the base URL dynamically
+$protocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http";
+$host = $_SERVER['HTTP_HOST'];
+$document_root = str_replace('\\', '/', $_SERVER['DOCUMENT_ROOT']);
+$app_root_path = str_replace('\\', '/', dirname(__DIR__));
+$web_path = str_replace($document_root, '', $app_root_path);
+
+define('BASE_URL', $protocol . '://' . $host . $web_path . '/');
+define('BASE_PATH', $app_root_path . '/');
+
 
 // Security Configuration
 define('SECRET_KEY', 'your-secret-key-here-change-this-in-production');
