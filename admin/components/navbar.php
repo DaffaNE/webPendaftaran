@@ -37,7 +37,7 @@ $adminInfo = Session::getAdmin();
                         <i class="fas fa-chevron-down ml-2 text-xs transition-transform duration-200 group-hover:rotate-180"></i>
                     </button>
                     <div class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                        <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200 rounded-t-lg">
+                        <a href="./coming_soon.php" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200 rounded-t-lg">
                             <i class="fas fa-list mr-3 text-blue-500"></i>Kelola Departemen
                         </a>
                     </div>
@@ -54,7 +54,7 @@ $adminInfo = Session::getAdmin();
                         <a href="./events.php" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200 rounded-t-lg">
                             <i class="fas fa-list mr-3 text-blue-500"></i>Daftar Event
                         </a>
-                        <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200">
+                        <a href="./coming_soon.php" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200">
                             <i class="fas fa-images mr-3 text-purple-500"></i>Galeri Event
                         </a>
                     </div>
@@ -82,7 +82,7 @@ $adminInfo = Session::getAdmin();
                         <i class="fas fa-chevron-down ml-2 text-xs transition-transform duration-200 group-hover:rotate-180"></i>
                     </button>
                     <div class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                        <a href="#" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200 rounded-t-lg">
+                        <a href="./coming_soon.php" class="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200 rounded-t-lg">
                             <i class="fas fa-users-cog mr-3 text-blue-500"></i>Kelola Admin
                         </a>
                     </div>
@@ -144,7 +144,7 @@ $adminInfo = Session::getAdmin();
                         <i class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                     </button>
                     <div class="mobile-dropdown-content hidden ml-6 space-y-1">
-                        <a href="#" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
+                        <a href="./coming_soon.php" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
                             <i class="fas fa-list mr-3 text-xs"></i>Kelola Departemen
                         </a>
                     </div>
@@ -162,7 +162,7 @@ $adminInfo = Session::getAdmin();
                         <a href="./events.php" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
                             <i class="fas fa-list mr-3 text-xs"></i>Daftar Event
                         </a>
-                        <a href="#" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
+                        <a href="./coming_soon.php" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
                             <i class="fas fa-images mr-3 text-xs"></i>Galeri Event
                         </a>
                     </div>
@@ -192,7 +192,7 @@ $adminInfo = Session::getAdmin();
                         <i class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                     </button>
                     <div class="mobile-dropdown-content hidden ml-6 space-y-1">
-                        <a href="#" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
+                        <a href="./coming_soon.php" class="flex items-center px-3 py-2 text-blue-200 hover:text-white hover:bg-blue-700 rounded-md text-sm">
                             <i class="fas fa-users-cog mr-3 text-xs"></i>Kelola Admin
                         </a>
                     </div>
