@@ -7,8 +7,8 @@
 // Database Configuration
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'teman_relawan');
-define('DB_USER', 'root');
-define('DB_PASS', ''); // Default XAMPP password is empty
+define('DB_USER', 'temt8941_angga');
+define('DB_PASS', 'Cilkucil2013@');
 
 // Application Configuration
 define('BASE_URL', 'http://localhost/teman-relawan/');
