@@ -521,7 +521,7 @@ $departemenTitle = ucfirst($departemen);
             
             // Now delete the registration data
             const BASE_URL = '<?php echo BASE_URL; ?>';
-            return fetch('${BASE_URL}api/pendaftar.php?action=delete', {
+            return fetch(`${BASE_URL}api/pendaftar.php?action=delete`, {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',
