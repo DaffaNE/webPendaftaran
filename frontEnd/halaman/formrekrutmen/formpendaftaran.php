@@ -672,7 +672,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         // Set image
         const eventImage = document.getElementById('eventImage');
         if (selectedEvent.image_path) {
-          eventImage.src = '/webPendaftaran/admin/uploads/imgEvent/' + selectedEvent.image_path;
+          eventImage.src = '/admin/uploads/imgEvent/' + selectedEvent.image_path;
           eventImage.alt = selectedEvent.title;
         } else {
           eventImage.src = '../../assets/image/example.png';
