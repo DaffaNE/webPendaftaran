@@ -1,0 +1,6 @@
+---
+# Replace /home/user/public_html/ with the correct deployment path on your cPanel server.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/temt8941/public_html/
+    - /bin/rsync -aP --exclude '.git' --exclude '.idea' --exclude 'cpanel.yml' . ${DEPLOYPATH} --delete-after
