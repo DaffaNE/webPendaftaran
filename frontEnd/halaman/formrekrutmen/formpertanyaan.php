@@ -483,9 +483,9 @@ $departemenTitle = ucfirst($departemen);
           confirmBack.disabled = true;
           
           const pendaftarUuid = '<?php echo $pendaftarUuid; ?>';
-          
+          const BASE_URL = '<?php echo BASE_URL; ?>';
           // First fetch the current pendaftar data for prefilling
-          fetch('api/pendaftar.php?action=read&uuid=' + pendaftarUuid, {
+          fetch(`${BASE_URL}api/pendaftar.php?action=read&uuid=` + pendaftarUuid, {
             method: 'GET',
             headers: {
               'Accept': 'application/json'
